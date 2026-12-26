@@ -1,0 +1,29 @@
+# 内部メモ・チーム作業ファイル（コミットしない）
+memory.md
+knowledge.md
+todo.md
+HANDOVER.md
+HANDOFF_*.md
+REFACTORING_*.md
+CODE_REVIEW_*.md
+CTO-AUDIT-REPORT.md
+.team/
+.worktrees/
+
+# 秘密値
+.env*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
